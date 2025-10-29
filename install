@@ -1,0 +1,7 @@
+#!/bin/zsh
+
+url="https://github.com/fiso64/slsk-batchdl/releases/download/v2.5.0/sldl_osx-arm64.zip"
+zipfile="sldl_osx-arm64.zip"
+
+curl -LO $url
+unzip $zipfile
