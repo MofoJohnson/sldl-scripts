@@ -1,0 +1,13 @@
+#!/bin/zsh
+
+playlist=$1
+
+spotify_id=$SPOTIFY_ID
+spotify_secret=$SPOTIFY_SECRET
+
+if [ -z "$spotify_id" ] || [ -z "$spotify_secret" ]; then
+    echo "Set SPOTIFY_ID and SPOTIFY_SECRET environment variables"
+    exit 1
+fi
+
+sldl $playlist --spotify-id $spotify_id --spotify-secret $spotify_secret
